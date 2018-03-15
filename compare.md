@@ -13,22 +13,22 @@ Lets assume baseline or expected image is called expected.png and actual or curr
     
 **Syntax**   
 ```
-compare <expected image file path> <actual image file path> <--options=value>
+pixage compare <expected image file path> <actual image file path> <--options=value>
 ```     
 **Examples**    
 ```    
 # relative file paths
-compare expected.png actual.png    
+pixage compare expected.png actual.png    
   
 or    
   
 # absolute file paths
-compare /Users/johndoe/images/expected.png /Users/johndoe/images/actual.png   
+pixage compare /Users/johndoe/images/expected.png /Users/johndoe/images/actual.png   
       
 or   
      
 # command with optional options
-compare expected.png actual.png --threshold=1 --fuzz=25 --color=red
+pixage compare expected.png actual.png --threshold=1 --fuzz=25 --color=red
 ```   
 _NOTE: file path can be absolute or relative to current working directory_    
 
@@ -45,7 +45,7 @@ There are 3 optional options for this command
 **Example**
 ```   
 # command with optional options
-compare expected.png actual.png --threshold=1 --fuzz=25 --color=red
+pixage compare expected.png actual.png --threshold=1 --fuzz=25 --color=red
 ``` 
 
 ## Output
