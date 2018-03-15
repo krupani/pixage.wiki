@@ -15,22 +15,22 @@ Lets assume baseline or expected image is called expected.png and actual or curr
     
 **Syntax**   
 ```
-resize_n_compare <expected image file path> <actual image file path> <--options=value>
+pixage resize_n_compare <expected image file path> <actual image file path> <--options=value>
 ```     
 **Examples**    
 ```    
 # relative file paths
-resize_n_compare expected.png actual.png    
+pixage resize_n_compare expected.png actual.png    
   
 or    
   
 # absolute file paths
-resize_n_compare /Users/johndoe/images/expected.png /Users/johndoe/images/actual.png   
+pixage resize_n_compare /Users/johndoe/images/expected.png /Users/johndoe/images/actual.png   
       
 or   
      
 # command with optional options
-resize_n_compare expected.png actual.png --threshold=1 --fuzz=25 --color=red --resize=desc --force=true
+pixage resize_n_compare expected.png actual.png --threshold=1 --fuzz=25 --color=red --resize=desc --force=true
 ```   
 _NOTE: file path can be absolute or relative to current working directory_    
    
@@ -51,7 +51,7 @@ There are 5 optional options for this command
 **Example**
 ```   
 # command with optional options
-resize_n_compare expected.png actual.png --threshold=1 --fuzz=25 --color=red --resize=desc --force=true
+pixage resize_n_compare expected.png actual.png --threshold=1 --fuzz=25 --color=red --resize=desc --force=true
 ```   
     
 ## Output
